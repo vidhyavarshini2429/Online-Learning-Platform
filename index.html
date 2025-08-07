@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Learning Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/Online learning Platform.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <div class="navbartop">
+            <div class="logo">
+                <img src="Images/logo.png" class="logo-img">
+            </div>
+            <div class="search">
+                <a href="search.html" class="search-a">
+                    <p class="search-p">Search...</p>
+                    <img src="Images/search.png" class="search-img">
+                </a>
+            </div>
+            <button type="button" class="cart" data-bs-toggle="modal" data-bs-target="#cartpopup">
+                <svg class="cart-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M280-80q-33 0-56.5-23.5T200-160q0-33 23.5-56.5T280-240q33 0 56.5 23.5T360-160q0 33-23.5 56.5T280-80Zm400 0q-33 0-56.5-23.5T600-160q0-33 23.5-56.5T680-240q33 0 56.5 23.5T760-160q0 33-23.5 56.5T680-80ZM246-720l96 200h280l110-200H246Zm-38-80h590q23 0 35 20.5t1 41.5L692-482q-11 20-29.5 31T622-440H324l-44 80h480v80H280q-45 0-68-39.5t-2-78.5l54-98-144-304H40v-80h130l38 80Zm134 280h280-280Z"/></svg>
+            </button>
+
+            <!--Cart Popup Content-->
+
+            <div class="modal fade" id="cartpopup" tabindex="-1" aria-labelledby="cartpopup" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="content-left-right">
+                            <div class="content-left">
+                                <img src="Images/financial_analysis_KPI_monitoring_system_mvp_product_UI_illustration-removebg-preview.png" class="content-left-img1">
+                                <img src="Images/download-removebg-preview.png" class="content-left-img2">
+                            </div>
+                            <div class="content-right">
+                                <h2 class="content-right-h2">Data Analyst</h2>
+                                <p class="content-right-p">Kickstart your career in data with our intensive, job-ready program.<br>Learn data analysis, visualization, SQL, Python, and real-world business insights.</p>
+                                <div class="content-right-figure">
+                                    <svg class="star-img" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="#f7c402">
+                                        <path d="M12 .587l3.668 7.568L24 9.423l-6 5.847L19.417 24 12 19.897 4.583 24 6 15.27 0 9.423l8.332-1.268z"/>
+                                    </svg>
+                                    <P class="content-right-figure-p">4.5</P>
+                                </div>
+                                <p class="content-right-average">Average Course Rating</p>
+                                <div class="content-right-average-right-left">
+                                    <div class="content-right-average-right">Original Price:</div>
+                                    <div class="content-right-average-left">Rs.10,447</div>
+                                </div>
+                                <div class="content-right-average-right-left">
+                                    <div class="content-right-average-right">Discount (83% off):</div>
+                                    <div class="content-right-average-left">-Rs.8,710</div>
+                                </div>
+                                <hr class="content-right-hr">
+                                <div class="content-right-average-right-left">
+                                    <div class="content-right-average-right">Total:</div>
+                                    <div class="content-right-average-left">Rs.1,737</div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="proceed-btn">Procced Checkout</p>
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="cart" data-bs-toggle="modal" data-bs-target="#Loginpopup">
+                <svg class="cart-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z"/></svg>
+            </button> 
+
+            <!--Login Popup-->
+
+            <div class="modal fade" id="Loginpopup" tabindex="-1" aria-labelledby="Loginpopup" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content" id="modal-content-login">
+                        <div class="d-flex justify-content-around mb-3">
+                            <h5 id="loginTab" class="tab-active" onclick="showLogin()">Login</h5>
+                            <h5 id="signupTab" class="tab" onclick="showSignup()">Signup</h5>
+                        </div>
+                        <div class="login-p">Welcome Back! Please login to your account</div>
+                        <p class="login-head">Username</p>
+                        <div class="login-box">
+                            <div class="login-box-name">abcd@gmail.com</div>
+                            <div class="login-box-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z"/></svg>
+                            </div>
+                        </div>
+                        <p class="login-head">Password</p>
+                        <div class="login-box">
+                            <div class="login-box-name">***********</div>
+                            <div class="login-box-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm0-80h480v-400H240v400Zm240-120q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80ZM240-160v-400 400Z"/></svg>
+                            </div>
+                        </div>
+                        <div class="remember-forget">
+                            <div class="remember">
+                                <input type="checkbox" class="checkbox-box">
+                                <p class="remember-p">Remember me</p>
+                            </div>
+                            <div class="forget">
+                                <p class="forget-p">Forgot Password?</p>
+                            </div>
+                        </div>
+                        <div class="login-btn">
+                            <p class="login-btn-p">Login</p>
+                        </div>
+                        <div class="user-signup">
+                            <p class="user-p">New user?</p>
+                            <p class="Signup-p">Sign up</p>
+                        </div>
+                    </div>
+                    <div class="modal-content-signup" id="modal-content-signup">
+                        <div class="d-flex justify-content-around mb-3">
+                            <h5 id="loginTab" class="tab" onclick="showLogin()">Login</h5>
+                            <h5 id="signupTab" class="tab-active" onclick="showSignup()">Signup</h5>
+                        </div>
+                        <div class="login-p">Welcome Back! Please login to your account</div>
+                        <p class="login-head">First Name</p>
+                        <div class="login-box">
+                            <div class="login-box-name">***********</div>
+                            <div class="login-box-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B7B7B7"><path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z"/></svg>
+                            </div>
+                        </div>
+                        <p class="login-head">Last Name</p>
+                        <div class="login-box">
+                            <div class="login-box-name">***********</div>
+                            <div class="login-box-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B7B7B7"><path d="M240-80q-33 0-56.5-23.5T160-160v-400q0-33 23.5-56.5T240-640h40v-80q0-83 58.5-141.5T480-920q83 0 141.5 58.5T680-720v80h40q33 0 56.5 23.5T800-560v400q0 33-23.5 56.5T720-80H240Zm0-80h480v-400H240v400Zm240-120q33 0 56.5-23.5T560-360q0-33-23.5-56.5T480-440q-33 0-56.5 23.5T400-360q0 33 23.5 56.5T480-280ZM360-640h240v-80q0-50-35-85t-85-35q-50 0-85 35t-35 85v80ZM240-160v-400 400Z"/></svg>
+                            </div>
+                        </div>
+                        <p class="login-head">Email</p>
+                        <div class="login-box">
+                            <div class="login-box-name">***********</div>
+                            <div class="login-box-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B7B7B7"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"/></svg>
+                            </div>
+                        </div>
+                        <p class="login-head">Password</p>
+                        <div class="login-box">
+                            <div class="login-box-name">***********</div>
+                            <div class="login-box-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B7B7B7"><path d="M480.08-326.67q72.25 0 122.75-50.58 50.5-50.57 50.5-122.83 0-72.25-50.58-122.75-50.57-50.5-122.83-50.5-72.25 0-122.75 50.58-50.5 50.57-50.5 122.83 0 72.25 50.58 122.75 50.57 50.5 122.83 50.5Zm-.24-62.66q-46.17 0-78.34-32.33-32.17-32.32-32.17-78.5 0-46.17 32.33-78.34 32.32-32.17 78.5-32.17 46.17 0 78.34 32.33 32.17 32.32 32.17 78.5 0 46.17-32.33 78.34-32.32 32.17-78.5 32.17ZM480-200q-146 0-264.67-82.5Q96.67-365 40-500q56.67-135 175.33-217.5Q334-800 480-800t264.67 82.5Q863.33-635 920-500q-56.67 135-175.33 217.5Q626-200 480-200Zm0-300Zm-.11 233.33q118.44 0 217.61-63.5 99.17-63.5 151.17-169.83-52-106.33-151.06-169.83-99.05-63.5-217.5-63.5-118.44 0-217.61 63.5-99.17 63.5-151.83 169.83 52.66 106.33 151.72 169.83 99.05 63.5 217.5 63.5Z"/></svg>
+                            </div>
+                        </div>
+                        <p class="login-head">Confirm Password</p>
+                        <div class="login-box">
+                            <div class="login-box-name">***********</div>
+                            <div class="login-box-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B7B7B7"><path d="M480.08-326.67q72.25 0 122.75-50.58 50.5-50.57 50.5-122.83 0-72.25-50.58-122.75-50.57-50.5-122.83-50.5-72.25 0-122.75 50.58-50.5 50.57-50.5 122.83 0 72.25 50.58 122.75 50.57 50.5 122.83 50.5Zm-.24-62.66q-46.17 0-78.34-32.33-32.17-32.32-32.17-78.5 0-46.17 32.33-78.34 32.32-32.17 78.5-32.17 46.17 0 78.34 32.33 32.17 32.32 32.17 78.5 0 46.17-32.33 78.34-32.32 32.17-78.5 32.17ZM480-200q-146 0-264.67-82.5Q96.67-365 40-500q56.67-135 175.33-217.5Q334-800 480-800t264.67 82.5Q863.33-635 920-500q-56.67 135-175.33 217.5Q626-200 480-200Zm0-300Zm-.11 233.33q118.44 0 217.61-63.5 99.17-63.5 151.17-169.83-52-106.33-151.06-169.83-99.05-63.5-217.5-63.5-118.44 0-217.61 63.5-99.17 63.5-151.83 169.83 52.66 106.33 151.72 169.83 99.05 63.5 217.5 63.5Z"/></svg>
+                            </div>
+                        </div>
+                        <div class="signup-btn">
+                            <p class="signup-btn-p">Signup</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="navbarbottom">
+            <a href="index.html" class="navlink-a">Home</a>
+            <a href="catalog.html" class="navlink-a">Catalog</a>
+            <a href="plans.html" class="navlink-a">Plans & Pricing</a>
+            <a href="online degree.html" class="navlink-a">Online Degrees</a>
+            <a href="about.html" class="navlink-a">About Us</a>
+        </div>
+    </div>
+    <div class="content">
+        <img src="Images/318c72f885cfdc73f5c4843a89d51e7f5db73770.jpg" class="home-img">
+        <div class="img-content">
+            <p class="img-content-p1">Learn Anytime, Anywhere. Your Future Starts Here.</p>
+            <p class="img-content-p2">Unlock new skills, transform your career, and achieve your dreams with flexible, expert-led online courses.</p>
+            <div class="start-browse">
+                <p class="start-browse-p">Start Learning Today</p>
+                <p class="start-browse-p">
+                    <a href="catalog.html" class="browse-a">
+                        Browse Course
+                    </a>
+                </p>
+            </div>
+        </div>
+        <div class="collabrate">
+            <p class="collabrate-p">We Collaborate with<span style="color: #14B8A6;" >250+ leading universities and companies</span></p>
+            <div class="collabrate-cards">
+                <img src="Images/8ee5600bd33d843cda6b7098f52ff85fae0377a1.png" class="collabrate-img">
+                <img src="Images/Chapbooks__Definition_and_Origins-removebg-preview.png" class="collabrate-img">
+                <img src="Images/codator_com-removebg-preview.png" class="collabrate-img">
+                <img src="Images/3711819d19e5211e2b6b64253f57508fceaec5ae.png" class="collabrate-img">
+                <img src="Images/1995__MSN__Microsoft__MSN__L20332_-removebg-preview.png" class="collabrate-img">
+                <img src="Images/Clemson_University_Logo___01_-_PNG_Logo_Vector_Brand_Downloads__SVG__EPS_-removebg-preview.png" class="collabrate-img">
+                <img src="Images/b016bcea865bdd1783cda0c38d05453a24771d91.png" class="collabrate-img">
+            </div>
+        </div>
+        <div class="reshape">
+            <h2 class="reshape-h2">Ready to reshape your professional path?</h2>
+            <div class="reshape-profession">
+                <p class="reshape-profession-p">Beginner</p>
+                <p class="reshape-profession-divider">|</p>
+                <p class="reshape-profession-p1"><span style="color: white;">Popular</span></p>
+                <p class="reshape-profession-p">Software Engineer & IT</p>
+                <p class="reshape-profession-p">Business</p>
+                <p class="reshape-profession-p">Data Scince & Analytics</p>
+                <p class="reshape-profession-p">Healthcare</p>
+            </div>
+            <div class="profession-cards">
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/financial_analysis_KPI_monitoring_system_mvp_product_UI_illustration-removebg-preview.png" class="profession-card1-img1">
+                        <img src="Images/download-removebg-preview.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Skilled<span style="color: #14B8A6;"> Data Analyst</span> </h2>
+                    <p class="profession-card1-p">Master data collection, analysis, and visualization. Learn tools like Excel, SQL, Python, and Tableau to drive data-driven decisions and launch a high-demand career.</p>
+                    <p class="profession-card1-p"><b>25,000+</b> jobs available<br><b>Credentials</b><br>Data Cleaning & Exploration<br>SQL Querying & Data Management<br>Data Visualization (Tableau, Power BI)</p>
+                </div>
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/c5b44ec7787071a59bc76b3feceba05f54553e04.png" class="profession-card1-img1">
+                        <img src="Images/Empower_Your_Look__Business_Style_Confidence_Tips-removebg-preview.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Certified<span style="color: #14B8A6;"> Data Scientist</span> </h2>
+                    <p class="profession-card1-p">Learn how to extract insights, build predictive models, and make data-driven decisions using Python, Machine Learning, SQL, and Big Data technologies. Earn a globally recognized credential to launch your high-demand career.</p>
+                    <p class="profession-card1-p"><b>26,899+</b> jobs available<br><b>Credentials</b><br>Data Mining and Predictive Analytics<br>Python for Data Science<br>Big Data Technologies (Hadoop, Spark)</p>
+                </div>
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/__Scale_Faster_with_Automation-removebg-preview.png" class="profession-card1-img1">
+                        <img src="Images/Indian_guy_standing_in_front_of_yellow_background___Premium_AI-generated_image-removebg-preview.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Skilled<span style="color: #14B8A6;"> ML Engineer</span> </h2>
+                    <p class="profession-card1-p">Master the art of building intelligent systems. Learn Python, Deep Learning, AI frameworks, and deploy real-world machine learning models. Get certified and fast-track your career in one of the fastest-growing tech fields.</p>
+                    <p class="profession-card1-p"><b>20,436+</b> jobs available<br><b>Credentials</b><br>Supervised and Unsupervised Learning<br>Neural Networks & Deep Learning<br>(TensorFlow, PyTorch)</p>
+                </div>
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/3d_Layout-removebg-preview.png" class="profession-card1-img1">
+                        <img src="Images/2c07c290f8054642e42ca7c6002d5b1c1bdd3c4f.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Certified<span style="color: #14B8A6;">ML Engineer</span> </h2>
+                    <p class="profession-card1-p">Master the art of building intelligent systems. Learn Python, Deep Learning, AI frameworks, and deploy real-world machine learning models. Get certified and fast-track your career in one of the fastest-growing tech fields.</p>
+                    <p class="profession-card1-p"><b>15,700+</b> jobs available<br><b>Credentials</b><br>Wireframing and Prototyping (Figma,<br>Adobe XD)<br>Visual Design Principles and Branding</p>
+                </div>
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/A_Step_by_Step_Guide_to_Reading_and_Understanding_SQL_Queries_-_KDnuggets-removebg-preview.png" class="profession-card1-img1">
+                        <img src="Images/download__1_-removebg-preview.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Skilled<span style="color: #14B8A6;"> SQL for Data Analysis</span> </h2>
+                    <p class="profession-card1-p">Master SQL queries, joins, aggregations, and subqueries to extract and analyze data from databases.</p>
+                    <p class="profession-card1-p"><b>25,000+</b> jobs available<br><b>Credentials</b><br>SQL Query Builder<br>Relational Data Explorer</p>
+                </div>
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/Free_Vector___Hand_drawn_flat_design_api_illustration-removebg-preview.png" class="profession-card1-img1">
+                        <img src="Images/download__2_-removebg-preview.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Certified<span style="color: #14B8A6;"> Advanced Excel for Professionals</span> </h2>
+                    <p class="profession-card1-p">Learn pivot tables, dashboards, VLOOKUP, Power Query, and advanced Excel analytics.</p>
+                    <p class="profession-card1-p"><b>26,899+</b> jobs available<br><b>Credentials</b><br>Excel Power User<br>Spreadsheet Data Analyst</p>
+                </div>
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/43253b55b8e1cc303a05ca2d1c1c645339f09387.png" class="profession-card1-img1">
+                        <img src="Images/15_Business_Photoshoot_Outfit_Ideas_To_Nail_Your_Look-removebg-preview.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Skilled<span style="color: #14B8A6;"> Python for Data Science</span> </h2>
+                    <p class="profession-card1-p">Explore Python basics, libraries like NumPy, pandas, and use them for data analysis and visualization.</p>
+                    <p class="profession-card1-p"><b>20,436+ </b> jobs available<br><b>Credentials</b><br>Python Data Wrangler<br>Data Analysis with Pandas</p>
+                </div>
+                <div class="profession-card1">
+                    <div class="profession-card1-img">
+                        <img src="Images/1abc52233f8e74d234d125ed0b76951bf010aa89.png" class="profession-card1-img1">
+                        <img src="Images/85b50673058206b9dad02424cabd64ff7b3a12fc.png" class="profession-card1-img2">
+                    </div>
+                    <h2 class="profession-card1-h2">Become a Certified <span style="color: #14B8A6;">Business Analytics</span> </h2>
+                    <p class="profession-card1-p">Learn to make data-driven business decisions using KPIs, dashboards, and case studies.</p>
+                    <p class="profession-card1-p"><b>15,700+</b> jobs available<br><b>Credentials</b><br>Business Data Analyst<br>KPI Insights Specialist</p>
+                </div>
+            </div>
+            <div class="choose">
+                <h2 class="choose-h2">Choose Your Role</h2>
+                <p class="choose-p">Gain the knowledge and skills you need to advance.</p>
+                <p class="choose-btn">
+                    <a href="catalog.html" class="choose-a">
+                        Explore All Roles
+                    </a>
+                </p>
+            </div>
+        </div>
+        <div class="learn">
+            <h2 class="learn-h2">Learn From the <span style="color: #14B8A6;">Experts</span>  Who Shape the Future</h2>
+            <div class="learn-cards">
+                <div class="learn-card1">
+                    <img src="Images/15d139b5ddc23500157a1030b1ea92e421501a2b.jpg" class="learn-card1-img">
+                    <h3 class="learn-card1-h3">Dr. Daniel Mark</h3>
+                    <p class="learn-card1-p">Data Science & Educator and Researcher with two PhD’s</p>
+                </div>
+                <div class="learn-card1">
+                    <img src="Images/5dd6ed6d0cf93e181a8909810f0d19aab970127e.jpg" class="learn-card1-img">
+                    <h3 class="learn-card1-h3">Myra</h3>
+                    <p class="learn-card1-p">Data Science Educator & Mentor</p>
+                </div>
+                <div class="learn-card1">
+                    <img src="Images/d0b89e5c61d37f6905d69d15217a0932cb0078ea.jpg" class="learn-card1-img">
+                    <h3 class="learn-card1-h3">Vihaan</h3>
+                    <p class="learn-card1-p">AI and Machine Learning Specialist</p>
+                </div>
+                <div class="learn-card1">
+                    <img src="Images/2f67603fdb61981bb2e6bd18280470ca83365dfa.jpg" class="learn-card1-img">
+                    <h3 class="learn-card1-h3">Ishaan</h3>
+                    <p class="learn-card1-p">Cloud Engineer and Big Data Instructor</p>
+                </div>
+            </div>
+        </div>
+        <div class="join">
+            <h2 class="join-h2">Join More Than  <span style="color: #14B8A6;">2,50,000 Learners</span> Countrywide</h2>
+            <p class="choose-btn">
+                <a href="catalog.html" class="choose-a">
+                    Start Learning Free
+                </a>
+            </p>
+        </div>
+        <div class="getassess">
+            <h2 class="getassess-h2">With our Subscription, Get Access To;</h2>
+            <div class="getassess-cards">
+                <div class="getassess-card1">
+                    <div class="getassess-left">
+                        <svg class="getassess-left-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    </div>
+                    <div class="getassess-right">
+                        <h2 class="getassess-right-h2">Join a Thriving Learning Community</h2>
+                        <p class="getassess-right-p">Subscribe to connect with mentors, peers, and industry experts — learn, collaborate, and grow together.</p>
+                    </div>
+                </div>
+                <div class="getassess-card1">
+                    <div class="getassess-left">
+                        <svg class="getassess-left-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    </div>
+                    <div class="getassess-right">
+                        <h2 class="getassess-right-h2">Work on Real-World Projects</h2>
+                        <p class="getassess-right-p">Gain hands-on experience! Subscribe now to access project-based courses designed to build real-world skills.</p>
+                    </div>
+                </div>
+                <div class="getassess-card1">
+                    <div class="getassess-left">
+                        <svg class="getassess-left-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    </div>
+                    <div class="getassess-right">
+                        <h2 class="getassess-right-h2">Earn Certificates That Matter</h2>
+                        <p class="getassess-right-p">Showcase your skills with verified certificates. Subscribe today and start building a portfolio that stands out.</p>
+                    </div>
+                </div>
+                <div class="getassess-card1">
+                    <div class="getassess-left">
+                        <svg class="getassess-left-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    </div>
+                    <div class="getassess-right">
+                        <h2 class="getassess-right-h2">Access Expert-Curated Courses</h2>
+                        <p class="getassess-right-p">Learn from the best in the industry. Subscribe to explore a rich library of courses tailored for your success.</p>
+                    </div>
+                </div>
+                <div class="getassess-card1">
+                    <div class="getassess-left">
+                        <svg class="getassess-left-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    </div>
+                    <div class="getassess-right">
+                        <h2 class="getassess-right-h2">Get Personalized Mentorship</h2>
+                        <p class="getassess-right-p">Unlock mentorship sessions with experts who guide your learning journey. Subscribe and take your skills higher!</p>
+                    </div>
+                </div>
+                <div class="getassess-card1">
+                    <div class="getassess-left">
+                        <svg class="getassess-left-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    </div>
+                    <div class="getassess-right">
+                        <h2 class="getassess-right-h2">Turn Learning into Career Growth</h2>
+                        <p class="getassess-right-p">Don’t just learn — grow your career. Subscribe for full access to skill paths, certifications, and job-ready projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="whyus">
+            <div class="whyus-left">
+                <h2 class="whyus-h2">Why Choose Us?</h2>
+                <p class="whyus-p"><b>Expert Mentors:</b> Learn from industry professionals with real-world experience</p>
+                <p class="whyus-p"><b>Hands-On Learning:</b> Practice with real projects, case studies, and assessments</p>
+                <p class="whyus-p"><b>Flexible Scheduling:</b> Learn anytime, anywhere, at your own pace</p>
+                <p class="whyus-p"><b>Career-Focused Curriculum:</b>: Skills that match today’s job market</p>
+                <p class="whyus-p"><b>Mentor Support:</b> Get weekly 1-on-1 guidance to stay on track</p>
+                <p class="whyus-p"><b>Track Progress:</b>Personalized dashboards to monitor your growth</p>
+                <p class="whyus-p"><b>Certification & Job Support:</b>Earn certificates and prepare for top tech roles</p>
+            </div>
+            <div class="whyus-right">
+                <img src="Images/Career Counselling.jpg" class="whyus-img">
+            </div>
+        </div>
+        <div class="guidance">
+            <div class="guidance-left">
+                <img src="Images/41213b178ec3aa7df36e1f99b9b0dea43ff6d8d9.jpg" class="guidance-left-img">
+            </div>
+            <div class="guidance-right">
+                <h2 class="guidance-right-h2">Personalized Guidance from Industry Experts</h2>
+                <p class="guidance-right-p">Get personalized guidance from industry experts who have mastered their fields.<br> Learn directly from mentors who understand your goals and help you achieve real-world success.</p>
+                <h3 class="guidance-right-h3">What Makes Our Instructors Exceptional:</h3>
+                <div class="guidance-right-point">
+                    <svg class="guidance-point-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    <p class="guidance-point-p">Proven Industry Experience</p>
+                </div>
+                <div class="guidance-right-point">
+                    <svg class="guidance-point-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    <p class="guidance-point-p">Personalized Mentorship</p>
+                </div>
+                <div class="guidance-right-point">
+                    <svg class="guidance-point-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    <p class="guidance-point-p">Updated and Practical Knowledge</p>
+                </div>
+                <div class="guidance-right-point">
+                    <svg class="guidance-point-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    <p class="guidance-point-p">Passion for Teaching</p>
+                </div>
+                <div class="guidance-right-point">
+                    <svg class="guidance-point-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#2563EB"><path d="M382-240 154-468l57-57 171 171 367-367 57 57-424 424Z"/></svg>
+                    <p class="guidance-point-p">Global Perspective</p>
+                </div>
+            </div>
+        </div>
+        <div class="review">
+            <h2 class="review-h2">From The <span style="color: blue;">EDU</span><span style="color: yellow;">LIFT</span> Community</h2>
+            <h2 class="review-h3">10+ million people have already joined EDULIFT</h2>
+            <div class="review-cards">
+                <div class="review-cards-left">
+                    <h3 class="review-cards-left-h3">Hear What Our Learners Are Saying</h3>
+                    <p class="review-cards-left-p">Our students' success stories speak for themselves.<br> See how personalized learning and expert mentorship have<br> transformed their careers and lives.</p>
+                </div>
+                <div class="review-cards-right">
+                    <div class="review-cards-right-card1">
+                        <img src="Images/a2f74ca130daef6ecb7cffa6af8c4ae2d1538da5.jpg" class="review-cards-right-card1-img">
+                        <img src="Images/collan.png" class="collan-img">
+                        <p class="review-cards-right-card1-p">The one-on-one mentorship sessions were a game-changer. I got clear guidance, project reviews, and career advice directly from an expert who genuinely cared about my success.</p>
+                        <div class="name-star">
+                            <p class="name-star-p">Rohit S.</p>
+                            <img src="Images/star.png" class="name-star-img">
+                        </div>
+                        <h3 class="review-cards-right-card1-h3">Data Analyst</h3>
+                    </div>
+                    <div class="review-cards-right-card1">
+                        <img src="Images/32a39c8f0a438cc72b410d421a2819dc2a1509ba.jpg" class="review-cards-right-card1-img">
+                        <img src="Images/collan.png" class="collan-img">
+                        <p class="review-cards-right-card1-p">The personalized feedback from my mentor completely changed my learning journey. Instead of just theory, I got real-world insights that helped me land my dream job in tech.</p>
+                        <div class="name-star">
+                            <p class="name-star-p">Nehan P.</p>
+                            <img src="Images/star.png" class="name-star-img">
+                        </div>
+                        <h3 class="review-cards-right-card1-h3">Software Developer</h3>
+                    </div>
+                    <div class="review-cards-right-card1">
+                        <img src="Images/ed9720dfe6d467673bcf4a4a209cf4a026384047.jpg" class="review-cards-right-card1-img">
+                        <img src="Images/collan.png" class="collan-img">
+                        <p class="review-cards-right-card1-p">Learning from someone who's actually worked in the industry made all the difference. My instructor didn’t just teach — they coached me, challenged me, and helped me grow faster than I ever expected.</p>
+                        <div class="name-star">
+                            <p class="name-star-p">Aaradhya V.</p>
+                            <img src="Images/star.png" class="name-star-img">
+                        </div>
+                        <h3 class="review-cards-right-card1-h3">Digital Marketing Specialist</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="flogo-fquick-fcatalog-fcontact">
+                <div class="flogo">
+                    <img src="Images/logo.png" class="flogo-img">
+                </div>
+                <div class="fquick">
+                    <h3 class="fquick-h3">Quick Access</h3>
+                    <p class="fquick-p">
+                        <a href="index.html" class="fquick-a">Home</a>
+                    </p>
+                    <p class="fquick-p">
+                        <a href="catalog.html" class="fquick-a">Catalog</a>
+                    </p>
+                    <p class="fquick-p">
+                        <a href="plans.html" class="fquick-a">Plans & Price</a>
+                    </p>
+                    <p class="fquick-p">
+                        <a href="about.html" class="fquick-a">About Us</a>
+                    </p>
+                </div>
+                <div class="fquick">
+                    <h3 class="fquick-h3">Catalog</h3>
+                    <p class="fquick-p">
+                        <a href="data analyst.html" class="fquick-a">Data Analyst</a>
+                    </p>
+                    <p class="fquick-p">
+                        <a href="online degree.html" class="fquick-a">Online Degrees</a>
+                    </p>
+                </div>
+                <div class="fquick">
+                    <h3 class="fquick-h3">Contact Us</h3>
+                    <div class="email">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"/></svg>
+                        <p class="email-p">Email: support@yourplatform.com</p>
+                    </div>
+                    <div class="email">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12ZM241-600l66-66-17-94h-89q5 41 14 81t26 79Zm358 358q39 17 79.5 27t81.5 13v-88l-94-19-67 67ZM241-600Zm358 358Z"/></svg>
+                        <p class="email-p">Phone: +1 (123) 456-7890</p>
+                    </div>
+                    <div class="email">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="m612-292 56-56-148-148v-184h-80v216l172 172ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-400Zm0 320q133 0 226.5-93.5T800-480q0-133-93.5-226.5T480-800q-133 0-226.5 93.5T160-480q0 133 93.5 226.5T480-160Z"/></svg>
+                        <p class="email-p">Support Hours: Mon–Fri, 9 AM to 6 PM (IST)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="followus">
+                <p class="followus-p">Follow with Us</p>
+                <img src="Images/followus.png" class="followus-img">
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+  function showLogin() {
+    document.getElementById("modal-content-login").style.display = "block";
+    document.getElementById("modal-content-signup").style.display = "none";
+    document.querySelectorAll("#loginTab").forEach(tab => tab.classList.add("tab-active"));
+    document.querySelectorAll("#signupTab").forEach(tab => tab.classList.remove("tab-active"));
+  }
+  function showSignup() {
+    document.getElementById("modal-content-signup").style.display = "block";
+    document.getElementById("modal-content-login").style.display = "none";
+    document.querySelectorAll("#signupTab").forEach(tab => tab.classList.add("tab-active"));
+    document.querySelectorAll("#loginTab").forEach(tab => tab.classList.remove("tab-active"));
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    showLogin();
+  });
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
